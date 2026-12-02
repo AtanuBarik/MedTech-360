@@ -3,7 +3,7 @@
 function ci2MonthRows(news){
   const months=[];
   for(let i=11;i>=0;i--){
-    const d=new Date("2026-09-18T00:00:00");d.setMonth(d.getMonth()-i);
+    const d=ciAsOf();d.setMonth(d.getMonth()-i);
     const key=d.toISOString().slice(0,7);months.push({key,label:d.toLocaleString("en",{month:"short"})+" '"+String(d.getFullYear()).slice(2)});
   }
   return months.map(m=>({label:m.label,value:news.filter(n=>n.date&&n.date.slice(0,7)===m.key).length,key:m.key}));
@@ -132,8 +132,8 @@ function ci2FeatureScore(p,dim,category,region){
   return ciPct(score);
 }
 function ci2QuarterSignals(company){
-  const news=ciSyntheticNews().filter(n=>n.company===company&&ciDateVal(n.date)>=new Date("2025-09-18T00:00:00")&&["Product & Services","Clinical, R&D"].includes(ciTheme(n)));
-  const qs=["2025 Q4","2026 Q1","2026 Q2","2026 Q3"];
+  const news=ciSyntheticNews().filter(n=>n.company===company&&ciDateVal(n.date)>=ciMonthsAgo(12)&&["Product & Services","Clinical, R&D"].includes(ciTheme(n)));
+  const qs=["2025 Q4","2026 Q1","2026 Q2","2026 Q3","2026 Q4"];
   return qs.map(q=>({label:q,value:news.filter(n=>ci2Quarter(n.date)===q).length}));
 }
 function ci2RegionalMatrix(profiles,regions){
@@ -173,7 +173,7 @@ function renderProductPortfolioPage(){
 
 /* M&A V2 */
 function ci2DealQuarterRows(rows){
-  const qs=["2025 Q4","2026 Q1","2026 Q2","2026 Q3"];return qs.map(q=>({label:q,value:rows.filter(x=>ci2Quarter(x.date)===q).length}));
+  const qs=["2025 Q4","2026 Q1","2026 Q2","2026 Q3","2026 Q4"];return qs.map(q=>({label:q,value:rows.filter(x=>ci2Quarter(x.date)===q).length}));
 }
 function ci2DealComplexity(x){
   let v=55;if(x.type==="M&A")v+=22;if(x.type==="Transformation")v+=18;if(x.rationale==="Technology / Digital")v+=8;if(x.rationale==="Geographic / Network")v+=6;return ciPct(v);
@@ -202,7 +202,7 @@ function renderMAPage(){
 
 /* SOCIAL / DIGITAL V2 */
 function ci2SocialMonths(profile,s){
-  const months=[];for(let i=5;i>=0;i--){const d=new Date("2026-09-18T00:00:00");d.setMonth(d.getMonth()-i);const label=d.toLocaleString("en",{month:"short"}),seed=ciHash(profile.name+"|"+s.platform+"|"+label);months.push({label,value:2+(seed%9)+(s.company==="All companies"?2:0)})}return months;
+  const months=[];for(let i=5;i>=0;i--){const d=ciAsOf();d.setMonth(d.getMonth()-i);const label=d.toLocaleString("en",{month:"short"}),seed=ciHash(profile.name+"|"+s.platform+"|"+label);months.push({label,value:2+(seed%9)+(s.company==="All companies"?2:0)})}return months;
 }
 function ci2PlatformMix(p,s){
   const ps=["LinkedIn","YouTube","X","Instagram"];return ps.map(pl=>({label:pl,value:8+(ciHash(p.name+pl+s.period)%33)}));

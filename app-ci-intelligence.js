@@ -17,13 +17,14 @@ function ciTheme(item){
   return CI_NEWS_THEMES.includes(t)?t:"Other";
 }
 function ciDateVal(s){return new Date((s||"2000-01-01")+"T00:00:00")}
-function ciMonthsAgo(n){const d=new Date("2026-09-18T00:00:00");d.setMonth(d.getMonth()-n);return d}
+function ciAsOf(){return new Date((window.MEDTECH_RESEARCH_AS_OF||"2026-12-02")+"T00:00:00")}
+function ciMonthsAgo(n){const d=ciAsOf();d.setMonth(d.getMonth()-n);return d}
 function ciPeriodCutoff(period){
-  if(period==="30 days")return new Date("2026-08-19T00:00:00");
+  if(period==="30 days"){const d=ciAsOf();d.setDate(d.getDate()-30);return d;}
   if(period==="90 days")return ciMonthsAgo(3);
   if(period==="6 months")return ciMonthsAgo(6);
-  if(period==="1 year")return new Date("2025-09-18T00:00:00");
-  if(period==="3 years")return new Date("2023-09-18T00:00:00");
+  if(period==="1 year")return ciMonthsAgo(12);
+  if(period==="3 years")return ciMonthsAgo(36);
   return new Date("2000-01-01T00:00:00");
 }
 function ciHash(str){let h=0;for(const c of String(str))h=(h*31+c.charCodeAt(0))>>>0;return h}
@@ -78,21 +79,10 @@ function ciDonut(items){
 
 /* -------- NEWS & ALERTS -------- */
 function ciSyntheticNews(){
-  const real=(window.CI_NEWS_RESEARCH&&CI_NEWS_RESEARCH[currentDomain])||[];
-  const seen=new Set(real.map(x=>x.company));
-  const extra=[];
-  ciProfiles().forEach((p,i)=>{
-    if(seen.has(p.name))return;
-    const source=(p.sources||[])[0];
-    extra.push({
-      date:"2026-02-"+String(8+(ciHash(p.name)%18)).padStart(2,"0"),
-      company:p.name,theme:"Financials",
-      title:p.name+" updates annual business priorities and performance",
-      summary:(p.financials?.latestInsights||[]).slice(0,2).join(" ")||("The latest company reporting highlights "+(p.focusTags||[]).join(", ")+" as core areas of focus."),
-      source:p.name,sourceType:"Company reporting",url:source?.url||"#",estimated:true
-    });
-  });
-  return [...real,...extra].sort((a,b)=>ciDateVal(b.date)-ciDateVal(a.date));
+  // Historical name retained for compatibility. Public news must have an actual dated source; no fabricated dates.
+  return ((window.CI_NEWS_RESEARCH&&CI_NEWS_RESEARCH[currentDomain])||[])
+    .filter(n=>!n.estimated&&n.url&&n.url!=="#"&&ciDateVal(n.date)<=ciAsOf())
+    .sort((a,b)=>ciDateVal(b.date)-ciDateVal(a.date));
 }
 function ciFilteredNews(){
   const s=ciIntelState["news-alerts"],cut=ciPeriodCutoff(s.period);

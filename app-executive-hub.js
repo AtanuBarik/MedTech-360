@@ -5,7 +5,7 @@ function execDaily(){return (window.EXECUTIVE_DAILY_DATA&&EXECUTIVE_DAILY_DATA[c
 function execPmr(){return (window.PMR_DEMO_DATA&&PMR_DEMO_DATA[currentDomain])||null}
 function execNews(){
   return ((window.CI_NEWS_RESEARCH&&CI_NEWS_RESEARCH[currentDomain])||[])
-    .filter(n=>String(n.date||"")>="2025-09-18")
+    .filter(n=>!n.estimated&&n.url&&n.url!=="#"&&ciDateVal(n.date)>=ciMonthsAgo(12)&&ciDateVal(n.date)<=ciAsOf())
     .sort((a,b)=>String(b.date).localeCompare(String(a.date)));
 }
 function execPriority(n){

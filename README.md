@@ -240,3 +240,7 @@ The Executive Hub assistant allows the user to select team, information need and
 
 ### Knowledge Repository prototype behavior
 Local file selection is browser-session only in the static frontend. Connector buttons demonstrate the target experience and do not authenticate to third-party systems until production APIs / enterprise connectors are wired.
+
+## 2 December 2026 public intelligence refresh
+
+`data-research-refresh-20261202.js` adds dated, source-linked signals and role-specific briefs across the six domains and five business roles. The role brief appears on the hub and overview pages for all access types. Public signals, market context, company profiles, CI/PMR validation lenses and research hypotheses are enriched; historical FY figures and illustrative models retain their original dates and status. The public news feed no longer generates synthetic dated company events. Rolling CI filters are anchored to the research cutoff (2026-12-02); Q4 2026 is partial. Public sources are not primary interviews or survey data; PMR counts, verbatims and project data remain synthetic. This is a curated snapshot, not a live web crawler or exhaustive company-profile revalidation.
