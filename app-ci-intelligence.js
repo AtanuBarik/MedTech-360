@@ -17,7 +17,7 @@ function ciTheme(item){
   return CI_NEWS_THEMES.includes(t)?t:"Other";
 }
 function ciDateVal(s){return new Date((s||"2000-01-01")+"T00:00:00")}
-function ciAsOf(){return new Date((window.MEDTECH_RESEARCH_AS_OF||"2026-12-02")+"T00:00:00")}
+function ciAsOf(){return new Date((window.MEDTECH_RESEARCH_AS_OF||"2026-12-03")+"T00:00:00")}
 function ciMonthsAgo(n){const d=ciAsOf();d.setMonth(d.getMonth()-n);return d}
 function ciPeriodCutoff(period){
   if(period==="30 days"){const d=ciAsOf();d.setDate(d.getDate()-30);return d;}

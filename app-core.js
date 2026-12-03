@@ -16,7 +16,7 @@ const BUSINESS_ROLES = {
   "Medical & Clinical Affairs, R&D & Innovation Team":{short:"Medical, Clinical & R&D",assistant:"Medical, clinical and innovation intelligence advisor",focus:"clinical evidence, unmet needs, emerging technology, workflow gaps, innovation signals and research priorities",ci:["product-portfolio","news-alerts"],pmr:["voc"]}
 };
 function applyDomainAliases(){
-  const stores=["DOMAIN_DATA","DOMAIN_ENRICHMENT","DOMAIN_EVIDENCE","EXECUTIVE_DAILY_DATA","EXECUTIVE_STRATEGY_DATA","EXECUTIVE_HUB_DATA","CI_NEWS_RESEARCH","CI_NEWS_EXTRA","CI_NEWS_MORE_1","CI_NEWS_MORE_2","PMR_DOMAIN_CONFIG","PMR_DEMO_DATA","PMR_V2_CONFIG","COMPANY_PROFILES"];
+  const stores=["DOMAIN_DATA","DOMAIN_ENRICHMENT","DOMAIN_EVIDENCE","EXECUTIVE_DAILY_DATA","EXECUTIVE_STRATEGY_DATA","EXECUTIVE_HUB_DATA","CI_NEWS_RESEARCH","CI_CONFERENCE_RESEARCH","CI_NEWS_EXTRA","CI_NEWS_MORE_1","CI_NEWS_MORE_2","PMR_DOMAIN_CONFIG","PMR_DEMO_DATA","PMR_V2_CONFIG","COMPANY_PROFILES"];
   stores.forEach(name=>{const store=window[name];if(!store)return;Object.entries(DOMAIN_NAME_MAP).forEach(([oldName,newName])=>{if(store[oldName]&&!store[newName])store[newName]=store[oldName];});});
   Object.keys(DOMAIN_NAME_MAP).forEach(oldName=>{if(DOMAIN_DATA[oldName])delete DOMAIN_DATA[oldName];});
 }
@@ -163,6 +163,7 @@ function setActiveNav(type,id){
 }
 function navigate(type,id){currentPage={type,id};window.location.hash=id?type+'/'+id:type;setActiveNav(type,id);renderCurrentPage();window.scrollTo({top:0,behavior:'smooth'})}
 function renderCurrentPage(){
+  renderResearchRefreshTimestamp();
   if(currentPage.type==='executive')renderExecutiveHub();
   else if(currentPage.type==='industry')renderIndustryOverview();
   else if(currentPage.type==='repository')renderKnowledgeRepository();
@@ -202,4 +203,10 @@ function medtechRefreshBrief(){
   if(!r||!role)return "";
   const refs=r.signals.slice(0,4).map(n=>'<li><a href="'+esc(n.url)+'" target="_blank" rel="noopener noreferrer">'+esc(n.date+' · '+n.title)+'</a></li>').join("");
   return '<section class="section medtech-refresh-brief"><div class="section-head"><div><h2>Role-specific intelligence brief</h2><p>Public research refresh through '+esc(window.MEDTECH_RESEARCH_AS_OF)+' · '+esc(businessRoleConfig().short)+'</p></div></div><div class="grid-2"><div class="card"><div class="card-title"><h3>'+esc(role[0])+'</h3><small>Strategic interpretation</small></div><p>'+esc(role[1])+'</p><p><strong>Research question:</strong> '+esc(role[2])+'</p></div><div class="card"><div class="card-title"><h3>Evidence & primary research priorities</h3><small>Hypotheses, not fieldwork results</small></div><p>'+esc(r.research)+'</p><ul>'+refs+'</ul></div></div></section>';
+}
+
+function renderResearchRefreshTimestamp(){
+  const time=$("medtechLastRefreshed"),value=window.MEDTECH_LAST_REFRESHED_AT;if(!time)return;
+  const stamp=new Date(value||"");if(!value||!Number.isFinite(stamp.getTime())){time.textContent="Not verified";time.removeAttribute("datetime");return;}
+  time.setAttribute("datetime",value);time.textContent=new Intl.DateTimeFormat("en-GB",{timeZone:"UTC",day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit",second:"2-digit",hourCycle:"h23"}).format(stamp)+" GMT";
 }

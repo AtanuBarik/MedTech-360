@@ -133,7 +133,7 @@ function ci2FeatureScore(p,dim,category,region){
 }
 function ci2QuarterSignals(company){
   const news=ciSyntheticNews().filter(n=>n.company===company&&ciDateVal(n.date)>=ciMonthsAgo(12)&&["Product & Services","Clinical, R&D"].includes(ciTheme(n)));
-  const qs=["2025 Q4","2026 Q1","2026 Q2","2026 Q3","2026 Q4"];
+  const qs=ciRollingQuarters();
   return qs.map(q=>({label:q,value:news.filter(n=>ci2Quarter(n.date)===q).length}));
 }
 function ci2RegionalMatrix(profiles,regions){
@@ -173,7 +173,7 @@ function renderProductPortfolioPage(){
 
 /* M&A V2 */
 function ci2DealQuarterRows(rows){
-  const qs=["2025 Q4","2026 Q1","2026 Q2","2026 Q3","2026 Q4"];return qs.map(q=>({label:q,value:rows.filter(x=>ci2Quarter(x.date)===q).length}));
+  const qs=ciRollingQuarters();return qs.map(q=>({label:q,value:rows.filter(x=>ci2Quarter(x.date)===q).length}));
 }
 function ci2DealComplexity(x){
   let v=55;if(x.type==="M&A")v+=22;if(x.type==="Transformation")v+=18;if(x.rationale==="Technology / Digital")v+=8;if(x.rationale==="Geographic / Network")v+=6;return ciPct(v);
@@ -319,3 +319,5 @@ function renderConferenceKOLPage(){
       '<div class="ci2-event-signals">'+events.map(e=>{const ns=ci2EventNews(e);return '<article><div><strong>'+esc(e.name)+'</strong><span>'+esc(e.start)+' · '+esc(e.venue)+'</span></div><b>'+ns.length+'</b><p>'+esc(ns.slice(0,3).map(n=>n.company+": "+n.title).join(" | ")||"No nearby source-linked launch / evidence signal is loaded.")+'</p></article>'}).join('')+'</div></section>'+
     '<section class="section">'+ciSectionTitle("Conference detail","Official dates, venue, themes, faculty / KOL references, company relevance and direct official links.","Past + upcoming")+'<div class="ci-conference-grid">'+events.map(e=>'<article class="ci-conference-card"><div class="ci-conf-top"><span class="'+e.status.toLowerCase()+'">'+esc(e.status)+'</span><time>'+esc(e.start)+(e.end&&e.end!==e.start?' → '+esc(e.end):'')+'</time></div><h3>'+esc(e.name)+'</h3><p class="venue">'+esc(e.venue)+'</p><p>'+esc(e.summary)+'</p><div class="ci-social-themes">'+(e.themes||[]).map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'+(profile?'<div class="ci-conf-relevance"><b>'+ciConferenceRelevance(e,profile)+'</b><span>'+esc(profile.name)+' relevance index</span></div>':'')+'<div class="ci-conf-kol"><b>Selected KOL / faculty</b><p>'+esc((e.kols||[]).join(" · "))+'</p></div><a href="'+e.url+'" target="_blank" rel="noopener">Open official conference website ↗</a></article>').join('')+'</div></section>';
 }
+
+function ciRollingQuarters(){const end=ciAsOf(),start=new Date(end.getFullYear(),Math.floor(end.getMonth()/3)*3,1);return Array.from({length:5},(_,i)=>{const d=new Date(start.getFullYear(),start.getMonth()-(4-i)*3,1);return d.getFullYear()+" Q"+(Math.floor(d.getMonth()/3)+1);});}

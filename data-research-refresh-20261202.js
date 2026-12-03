@@ -1,7 +1,8 @@
-/* MedTech 360 public-intelligence refresh, research cutoff 2026-12-02.
+/* MedTech 360 public-intelligence refresh, research cutoff 2026-12-03.
    Sources are dated public disclosures; interpretations and PMR validation questions are not findings.
    Loaded after existing data and before app-core's domain alias mapping. */
-window.MEDTECH_RESEARCH_AS_OF = "2026-12-02";
+window.MEDTECH_RESEARCH_AS_OF = "2026-12-03";
+window.MEDTECH_LAST_REFRESHED_AT = "2026-12-03T07:20:47Z";
 window.MEDTECH_REFRESH = {
   "Autoimmunity & Allergy": {
     "signals": [
@@ -28,6 +29,18 @@ window.MEDTECH_REFRESH = {
         "sourceType": "Company scientific update",
         "revenue": "",
         "source": "Revvity / EUROIMMUN"
+      },
+      {
+        "date": "2026-11-24",
+        "company": "Thermo Fisher Scientific",
+        "theme": "Product & Services",
+        "title": "EXENT GAM assay gains expanded monitoring claim",
+        "summary": "Thermo Fisher announced FDA clearance extending its mass-spectrometry immunoglobulin isotype assay to aid monitoring of multiple myeloma and Waldenstrom macroglobulinaemia. This is an adjacent specialty-immunology development, not an allergy or autoimmune indication. Monitor workflow and clinical utility in the labeled population.",
+        "url": "https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Expands-Clinicians-Ability-to-Monitor-Multiple-Myeloma-with-First-of-Its-Kind-FDA-Clearance/default.aspx",
+        "milestone": "Regulatory Milestone",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Thermo Fisher Scientific"
       },
       {
         "date": "2026-11-13",
@@ -70,9 +83,9 @@ window.MEDTECH_REFRESH = {
       "~$0.8B",
       "Revvity immunodiagnostics 2026E",
       "Company estimate from November 2026 Investor Day",
-      2
+      3
     ],
-    "context": "Recent research and investment disclosures point to competition on disease-specific biomarkers, specialty immunoassay workflow and training. Compare assay claims against regional labeling and published validation; menu breadth alone is not a measure of clinical utility.",
+    "context": "Recent research and investment disclosures point to competition on disease-specific biomarkers, specialty immunoassay workflow and training. Compare assay claims against regional labeling and published validation; menu breadth alone is not a measure of clinical utility. The EXENT clearance illustrates expansion into adjacent longitudinal specialty-protein testing, not a new autoimmune indication.",
     "dynamics": [
       "Benchmark component availability by allergen, locally cleared indications, interpretive evidence and the decisions a result can change. Distinguish sensitization from clinically confirmed allergy.",
       "Compare random-access capability, total hands-on time, repeat rates, reagent logistics, LIS integration and training requirements in a real laboratory workflow.",
@@ -88,27 +101,27 @@ window.MEDTECH_REFRESH = {
     "roles": [
       [
         "Growth and evidence risk",
-        "Revvity's 2026E mix underscores the economic significance of autoimmune diagnostics within its portfolio. Monitor competitor assay expansion and integration economics alongside specialty-testing access; do not equate a competitor's business mix with market share.",
+        "Revvity's 2026E mix underscores the economic significance of autoimmune diagnostics within its portfolio. Monitor competitor assay expansion and integration economics alongside specialty-testing access; do not equate a competitor's business mix with market share. Track specialty-protein testing separately from allergy and autoimmune revenue.",
         "Which labs or health systems can substantiate growth through expanded menus, higher throughput and fewer diagnostic handoffs?"
       ],
       [
         "Assay and platform roadmap",
-        "The November autoantibody research suggests additional biomarker opportunities, while the IMMULITE clearance illustrates incremental menu competition. Prioritize clinical utility, regional regulatory status, sample needs and workflow economics when comparing candidate assays.",
+        "The November autoantibody research suggests additional biomarker opportunities, while the IMMULITE clearance illustrates incremental menu competition. Prioritize clinical utility, regional regulatory status, sample needs and workflow economics when comparing candidate assays. Compare assay-specific claims, automation and analytical workflow before prioritizing platform investments.",
         "Which assays or interpretive features would change ordering behavior, reflex pathways or laboratory switching decisions?"
       ],
       [
         "Positioning and implementation",
-        "Euroimmun's IDS training harmonization reinforces the need to benchmark onboarding, result interpretation and technical support alongside test performance. Separate messages for allergists and rheumatologists from those for laboratory directors and purchasing teams.",
+        "Euroimmun's IDS training harmonization reinforces the need to benchmark onboarding, result interpretation and technical support alongside test performance. Separate messages for allergists and rheumatologists from those for laboratory directors and purchasing teams. Validate whether specialty-lab buyers value integrated assay education and technical support.",
         "Which service, education or ordering-support claims are credible to each persona, and who controls instrument and reagent purchasing?"
       ],
       [
         "Adjacency and partnerships",
-        "Autoimmune nephrology and early type 1 diabetes biomarkers are research adjacencies, not established commercial opportunities. Assess partner assay validation, regulatory route, access and commercial fit before estimating addressable revenue.",
+        "Autoimmune nephrology and early type 1 diabetes biomarkers are research adjacencies, not established commercial opportunities. Assess partner assay validation, regulatory route, access and commercial fit before estimating addressable revenue. Screen adjacent protein-monitoring opportunities for channel and evidence fit.",
         "Where do specialty laboratories and academic collaborators see sufficient unmet need to justify a validation partnership?"
       ],
       [
         "Clinical utility and R&D",
-        "The November GAD/IA2 and anti-nephrin signals merit evidence appraisal rather than immediate product claims. Compare analytical performance, reference populations, disease specificity, clinical pathways and prospective utility before moving into product development.",
+        "The November GAD/IA2 and anti-nephrin signals merit evidence appraisal rather than immediate product claims. Compare analytical performance, reference populations, disease specificity, clinical pathways and prospective utility before moving into product development. Assess EXENT's monitoring indication independently of emerging GAD, IA2 and anti-nephrin research.",
         "What prospective evidence would justify a biomarker entering a reflex pathway, and which clinicians would act on the result?"
       ]
     ],
@@ -116,6 +129,18 @@ window.MEDTECH_REFRESH = {
   },
   "Diabetes & Blood Glucose Monitoring": {
     "signals": [
+      {
+        "date": "2026-11-16",
+        "company": "Senseonics",
+        "theme": "Partnership, M&A",
+        "title": "Eversense 365 and iLet integration commercially launched",
+        "summary": "Senseonics and Beta Bionics announced commercial availability of the Eversense 365 implantable CGM integrated with the iLet Bionic Pancreas automated insulin delivery system. The launch converts the September partnership into an available ecosystem; evaluate insertion access, coverage, onboarding and sustained use before forecasting uptake.",
+        "url": "https://www.senseonics.com/investor-relations/news-releases/2026/11-16-2026-211206789",
+        "milestone": "Partnership",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Senseonics"
+      },
       {
         "date": "2026-10-29",
         "company": "Dexcom",
@@ -157,9 +182,9 @@ window.MEDTECH_REFRESH = {
       "11%",
       "Dexcom Q3 2026 revenue growth",
       "Reported and organic year-over-year growth; company results",
-      0
+      1
     ],
-    "context": "Recent diabetes-device competition combines broader clinical evidence for CGM with differentiated sensor capabilities. Clinical trial outcomes and regulatory approval must be separated from reimbursement, commercial availability and persistent real-world use.",
+    "context": "Recent diabetes-device competition combines broader clinical evidence for CGM with differentiated sensor capabilities. Clinical trial outcomes and regulatory approval must be separated from reimbursement, commercial availability and persistent real-world use. The November Eversense–iLet launch creates a differentiated long-wear sensor and AID pairing; adoption depends on implantation and access.",
     "dynamics": [
       "CONNECT adds randomized evidence in a non-insulin-treated type 2 population. Monitor payer policies separately from evidence publication and assess persistence beyond the trial.",
       "Evaluate interoperability using approved device pairings, software versions, reliability, data portability and patient onboarding. A connected ecosystem is not automatically interoperable across manufacturers.",
@@ -175,27 +200,27 @@ window.MEDTECH_REFRESH = {
     "roles": [
       [
         "Growth and access",
-        "Dexcom's Q3 growth and the CONNECT publication support monitoring of CGM expansion beyond intensive insulin use, while Abbott's dual-analyte approval signals product differentiation. Separate potential patient reach from payer eligibility and sustained paid utilization.",
+        "Dexcom's Q3 growth and the CONNECT publication support monitoring of CGM expansion beyond intensive insulin use, while Abbott's dual-analyte approval signals product differentiation. Separate potential patient reach from payer eligibility and sustained paid utilization. Monitor commercial economics of implantable CGM–AID pairings separately from launch announcements.",
         "How does adoption change across insulin status, coverage and care settings, and which channels deliver sustained use?"
       ],
       [
         "Sensor and ecosystem roadmap",
-        "Libre Duo introduces a glucose-ketone monitoring proposition, while CONNECT strengthens evidence for a broader CGM audience. Compare labeled indications, clinical utility, device burden, interoperability and support requirements before prioritizing sensor features.",
+        "Libre Duo introduces a glucose-ketone monitoring proposition, while CONNECT strengthens evidence for a broader CGM audience. Compare labeled indications, clinical utility, device burden, interoperability and support requirements before prioritizing sensor features. Benchmark approved pairings, data sharing, insertion and replacement workflows.",
         "What incremental value would ketone monitoring, longer wear or easier data interpretation deliver relative to cost and alarm burden?"
       ],
       [
         "Segmented commercialization",
-        "Non-insulin type 2 diabetes is a distinct adoption opportunity rather than an extension of specialist-only messaging. Test primary-care workflow, payer evidence, retail/OTC channels and patient training; claims must remain within labeling and validated outcomes.",
+        "Non-insulin type 2 diabetes is a distinct adoption opportunity rather than an extension of specialist-only messaging. Test primary-care workflow, payer evidence, retail/OTC channels and patient training; claims must remain within labeling and validated outcomes. Test whether longer wear offsets procedure burden for patients and prescribers.",
         "Which evidence and support propositions change prescribing or purchase decisions for PCPs, endocrinologists, payers and users?"
       ],
       [
         "Partnerships and access models",
-        "Clinical evidence and sensor innovation can create adjacent opportunities in digital coaching, primary care and interoperable insulin delivery. Assess partner economics, secure data exchange, reimbursement and longitudinal engagement before forecasting revenue.",
+        "Clinical evidence and sensor innovation can create adjacent opportunities in digital coaching, primary care and interoperable insulin delivery. Assess partner economics, secure data exchange, reimbursement and longitudinal engagement before forecasting revenue. Evaluate distribution and implantation networks as potential partnership levers.",
         "Which pharmacy, health-system or digital-platform partnerships could reduce access and replenishment friction?"
       ],
       [
         "Evidence and innovation",
-        "The CONNECT trial reports an incremental HbA1c benefit in its studied non-insulin type 2 population. Evaluate baseline risk, duration, persistence, generalizability and independent replication; test dual-analyte clinical utility separately.",
+        "The CONNECT trial reports an incremental HbA1c benefit in its studied non-insulin type 2 population. Evaluate baseline risk, duration, persistence, generalizability and independent replication; test dual-analyte clinical utility separately. Compare safety, accuracy, insertion/removal burden and real-world persistence.",
         "What clinical endpoints and real-world evidence would establish value for distinct patient groups and payer decisions?"
       ]
     ],
@@ -203,6 +228,18 @@ window.MEDTECH_REFRESH = {
   },
   "Ophthalmology & Eye Health": {
     "signals": [
+      {
+        "date": "2026-11-16",
+        "company": "Johnson & Johnson Vision",
+        "theme": "Partnership, M&A",
+        "title": "J&J agrees to acquire Ollin Biosciences",
+        "summary": "Johnson & Johnson announced a definitive agreement to acquire Ollin for $2.2 billion upfront, with potential additional milestones, adding investigational Phase 3 retinal bispecific antibody OLN324. This is a pharmaceutical adjacency to vision care, subject to closing and clinical/regulatory development.",
+        "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-ollin-biosciences-and-late-stage-bispecific-antibody-with-best-in-class-potential-in-ophthalmology",
+        "milestone": "M&A",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Johnson & Johnson"
+      },
       {
         "date": "2026-11-10",
         "company": "Alcon",
@@ -216,6 +253,18 @@ window.MEDTECH_REFRESH = {
         "source": "Alcon"
       },
       {
+        "date": "2026-10-29",
+        "company": "Bausch + Lomb",
+        "theme": "Clinical, R&D",
+        "title": "Multinational dry-eye survey highlights education gaps",
+        "summary": "Bausch + Lomb reported a five-country consumer survey in which self-reported symptoms exceeded reported professional diagnosis, with self-management and delayed care common. Company-sponsored survey evidence is not clinical prevalence or MedTech 360 PMR; use it to frame education and referral hypotheses.",
+        "url": "https://ir.bausch.com/press-releases/bausch-lomb-announces-publication-multinational-survey-results-highlighting-burden",
+        "milestone": "",
+        "sourceType": "Company scientific update",
+        "revenue": "",
+        "source": "Bausch + Lomb"
+      },
+      {
         "date": "2026-10-28",
         "company": "Bausch + Lomb",
         "theme": "Financials",
@@ -226,15 +275,27 @@ window.MEDTECH_REFRESH = {
         "sourceType": "Company press release",
         "revenue": "$1.375B Q3 2026",
         "source": "Bausch + Lomb"
+      },
+      {
+        "date": "2026-09-24",
+        "company": "Rayner",
+        "theme": "Product & Services",
+        "title": "RayOne Galaxy and Galaxy Toric gain US approval and availability",
+        "summary": "Rayner announced FDA approval and US commercial availability for RayOne Galaxy and Galaxy Toric spiral-optic IOLs. Assess the labeled indications, IDE evidence, comparative refractive outcomes and patient-reported visual disturbances independently of promotional claims.",
+        "url": "https://rayner.com/global/rayner-announces-fda-approval-of-galaxy-the-worlds-first-spiral-iol/",
+        "milestone": "Regulatory Milestone",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Rayner"
       }
     ],
     "fact": [
       "$234M",
       "Bausch + Lomb Q3 surgical sales",
       "Q3 2026, +9% reported; includes more than IOLs",
-      1
+      3
     ],
-    "context": "The Q3 disclosures show diverging performance within ophthalmic surgical portfolios, reinforcing the distinction between premium IOL competition and equipment/consumable growth. Compare clinical outcomes, economics and workflow integration rather than interpreting segment revenue as market share.",
+    "context": "The Q3 disclosures show diverging performance within ophthalmic surgical portfolios, reinforcing the distinction between premium IOL competition and equipment/consumable growth. Compare clinical outcomes, economics and workflow integration rather than interpreting segment revenue as market share. Rayner's US spiral-IOL launch, Bausch + Lomb's dry-eye survey and J&J's proposed Ollin acquisition reinforce distinct opportunities in cataract optics, education and retinal therapy.",
     "dynamics": [
       "Assess planning software adoption, integration with biometry and surgical equipment, data transfer and staff training. Measure case preparation time and repeat measurements.",
       "Compare equipment, consumables, service contracts and digital planning as a linked workflow. Installed-base expansion may support consumables but does not guarantee implant conversion.",
@@ -250,27 +311,27 @@ window.MEDTECH_REFRESH = {
     "roles": [
       [
         "Surgical growth mix",
-        "Alcon's Q3 equipment and consumables momentum contrasts with its implantable pressure, while Bausch + Lomb reported premium-IOL-driven surgical growth. Track surgical revenue, implant mix and installed-base utilization separately; neither disclosure establishes comparative market share.",
+        "Alcon's Q3 equipment and consumables momentum contrasts with its implantable pressure, while Bausch + Lomb reported premium-IOL-driven surgical growth. Track surgical revenue, implant mix and installed-base utilization separately; neither disclosure establishes comparative market share. Track premium IOL competition and retinal investment as distinct economic pools.",
         "Which cataract, retinal and digital-workflow segments have demonstrable procedure, utilization and margin potential?"
       ],
       [
         "Portfolio trade-offs",
-        "Premium IOL competition and equipment launches make it important to benchmark the full diagnostic-to-surgery workflow, not just lens optics. Compare visual outcomes, eligibility, delivery systems, surgeon learning curve and planning integration.",
+        "Premium IOL competition and equipment launches make it important to benchmark the full diagnostic-to-surgery workflow, not just lens optics. Compare visual outcomes, eligibility, delivery systems, surgeon learning curve and planning integration. Include Galaxy in premium IOL benchmarks by labeled indication, optical design and outcomes.",
         "Where would differentiated lens performance or reduced operating-room friction change product selection?"
       ],
       [
         "Patient conversion and channel",
-        "Premium IOL growth and competitive pressure warrant distinct messaging for surgeons, practice managers and patients. Validate refractive-outcome claims, counseling tools, pricing transparency and ASC economics before proposing channel actions.",
+        "Premium IOL growth and competitive pressure warrant distinct messaging for surgeons, practice managers and patients. Validate refractive-outcome claims, counseling tools, pricing transparency and ASC economics before proposing channel actions. Use external dry-eye survey evidence to frame education and referral hypotheses, not client-owned VOC.",
         "Which patient segments and surgeon practices convert when supported by credible counseling and workflow tools?"
       ],
       [
         "Platform and retinal adjacencies",
-        "Alcon's Q3 update referenced its announced Neurotech acquisition, illustrating potential convergence of eye-care platforms and retinal therapy. Evaluate strategic fit, deal status and reimbursement separately from device portfolio performance.",
+        "Alcon's Q3 update referenced its completed Neurotech acquisition, illustrating potential convergence of eye-care platforms and retinal therapy. Evaluate strategic fit, deal status and reimbursement separately from device portfolio performance. Compare the proposed Ollin transaction and Alcon's Neurotech acquisition for retinal channel fit and clinical risk.",
         "Which diagnostic, surgical or therapeutic partnerships add an actionable step to the ophthalmic care pathway?"
       ],
       [
         "Clinical differentiation",
-        "Clinical evidence for premium optics should distinguish defocus range, contrast sensitivity, dysphotopsia and patient-reported satisfaction across labeled populations. Equipment claims need workflow and safety validation, not only launch or sales data.",
+        "Clinical evidence for premium optics should distinguish defocus range, contrast sensitivity, dysphotopsia and patient-reported satisfaction across labeled populations. Equipment claims need workflow and safety validation, not only launch or sales data. Review Galaxy IDE data and the investigational retinal asset independently; neither a launch nor a deal establishes superiority.",
         "Which comparative endpoints and follow-up durations would persuade cataract surgeons and support responsible patient counseling?"
       ]
     ],
@@ -278,6 +339,18 @@ window.MEDTECH_REFRESH = {
   },
   "Orthopedics & Sports Medicine": {
     "signals": [
+      {
+        "date": "2026-11-06",
+        "company": "Zimmer Biomet",
+        "theme": "Product & Services",
+        "title": "Zimmer Biomet presents surgeon-guided autonomy strategy",
+        "summary": "Zimmer Biomet described a vision for intelligent orthopedic surgery linking planning, execution and recovery while retaining surgeon control. This is a technology framework, not a clearance or proof of autonomous surgical outcomes. Track product-level milestones and workflow evidence.",
+        "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/11-06-2026-123050288",
+        "milestone": "",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Zimmer Biomet"
+      },
       {
         "date": "2026-11-04",
         "company": "Smith+Nephew",
@@ -325,15 +398,27 @@ window.MEDTECH_REFRESH = {
         "sourceType": "Company press release",
         "revenue": "$6.5B Q3 2026",
         "source": "Stryker"
+      },
+      {
+        "date": "2026-10-13",
+        "company": "Zimmer Biomet",
+        "theme": "Partnership, M&A",
+        "title": "Zimmer Biomet extends THINK Surgical distribution agreement",
+        "summary": "The companies extended distribution of an exclusive version of the wireless handheld TMINI robot compatible with the Persona Knee System. Monitor account access, utilization, implant pull-through and training requirements; the agreement alone does not establish market share.",
+        "url": "https://investor.zimmerbiomet.com/news-and-events/news/2026/10-13-2026-123052740",
+        "milestone": "Partnership",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Zimmer Biomet"
       }
     ],
     "fact": [
       "7.9%",
       "Smith+Nephew Sports Medicine & ENT Q3 growth",
       "Underlying growth, Q3 2026; not industry growth",
-      0
+      1
     ],
-    "context": "Q3 results indicate different trajectories in sports medicine and joint reconstruction. Portfolio breadth, cementless fixation, robotic workflows, instrument-set availability and implementation services all merit separate benchmarking.",
+    "context": "Q3 results indicate different trajectories in sports medicine and joint reconstruction. Portfolio breadth, cementless fixation, robotic workflows, instrument-set availability and implementation services all merit separate benchmarking. Zimmer Biomet's surgeon-guided autonomy vision and extended TMINI distribution agreement underline competition around enabling technology and implementation economics.",
     "dynamics": [
       "Measure robot utilization, case time, capital economics, training and implant compatibility at hospitals and ASCs. Clearance does not establish utilization or outcomes superiority.",
       "Evaluate availability of instruments and implants, set deployment, service uptime and surgeon support across the episode. Compare contractual flexibility and conversion effort.",
@@ -349,27 +434,27 @@ window.MEDTECH_REFRESH = {
     "roles": [
       [
         "Portfolio economics",
-        "Smith+Nephew's sports-medicine momentum and US knee pressure contrast with Stryker's orthopaedics volume growth. Track procedure mix, US conversion, cementless adoption and service delivery independently from group growth.",
+        "Smith+Nephew's sports-medicine momentum and US knee pressure contrast with Stryker's orthopaedics volume growth. Track procedure mix, US conversion, cementless adoption and service delivery independently from group growth. Track robotic installed-base and implant economics without assuming share gains.",
         "Which procedure families and accounts combine attractive utilization, margins and credible switching potential?"
       ],
       [
         "Implant and enabling technology",
-        "Cementless LANDMARK clearance and TESSA first cases create specific benchmark points, not immediate evidence of comparative superiority. Evaluate implant compatibility, case efficiency, set deployment, surgeon training and robotic workflow fit.",
+        "Cementless LANDMARK clearance and TESSA first cases create specific benchmark points, not immediate evidence of comparative superiority. Evaluate implant compatibility, case efficiency, set deployment, surgeon training and robotic workflow fit. Compare handheld and full-platform robotics, compatibility, planning and service requirements.",
         "Which feature and service gaps most constrain conversion in cementless knees, ACL repair and robotic reconstruction?"
       ],
       [
         "Account conversion",
-        "Clinical familiarity and operational readiness can be as important as implant features when competing for surgeons and procurement. Validate a value story around case support, instrument availability, training and TCO with hospital and ASC decision makers.",
+        "Clinical familiarity and operational readiness can be as important as implant features when competing for surgeons and procurement. Validate a value story around case support, instrument availability, training and TCO with hospital and ASC decision makers. Validate setup, utilization and service promises with surgeons and ASC buyers.",
         "Who influences surgeon preference, value-analysis approval and final contracting, and which support promises are measurable?"
       ],
       [
         "Strategic portfolio options",
-        "Smith+Nephew reiterated investment emphasis on sports medicine and wound management while exploring orthopaedic options; its report stated J&J discussions had ended. Treat alternatives as strategic possibilities, not a completed transaction.",
+        "Smith+Nephew reiterated investment emphasis on sports medicine and wound management while exploring orthopaedic options; its report stated J&J discussions had ended. Treat alternatives as strategic possibilities, not a completed transaction. Examine distribution agreements for reach, exclusivity and partner dependency.",
         "Which complementary implant, service or robotics assets could improve coverage and account economics without excessive integration burden?"
       ],
       [
         "Clinical and surgical innovation",
-        "The recent LANDMARK and TESSA milestones warrant indication-specific evidence review and post-launch monitoring. Compare alignment, fixation, functional outcomes, complications, learning curves and operating-room workflow in appropriate populations.",
+        "The recent LANDMARK and TESSA milestones warrant indication-specific evidence review and post-launch monitoring. Compare alignment, fixation, functional outcomes, complications, learning curves and operating-room workflow in appropriate populations. Separate autonomy strategy from approved device functions and comparative evidence.",
         "Which study designs and endpoints would establish a meaningful improvement in surgical outcomes or efficiency?"
       ]
     ],
@@ -377,6 +462,18 @@ window.MEDTECH_REFRESH = {
   },
   "Advanced Wound Management": {
     "signals": [
+      {
+        "date": "2026-11-18",
+        "company": "Convatec",
+        "theme": "Financials",
+        "title": "Convatec 10-month update highlights wound portfolio mix",
+        "summary": "Convatec reported low-to-mid single-digit year-to-date advanced wound care growth excluding InnovaMatrix and reduced FY2026 InnovaMatrix revenue expectations to around $5 million. Distinguish dressings from skin substitutes; management-reported product share gains are not independently measured category shares.",
+        "url": "https://www.lse.co.uk/rns/CTEC/convatec-10-month-trading-update-kqxhtg4eqkmmby9.html?mobile_view=mobile",
+        "milestone": "",
+        "sourceType": "Regulatory news disclosure",
+        "revenue": "",
+        "source": "Convatec"
+      },
       {
         "date": "2026-11-05",
         "company": "Solventum",
@@ -419,7 +516,7 @@ window.MEDTECH_REFRESH = {
         "theme": "Product & Services",
         "title": "Solventum announces Restrata and V.A.C. combined-use clearance",
         "summary": "Solventum announced FDA 510(k) clearance for combined use of Restrata Synthetic Electrospun Fiber Matrix and V.A.C. Therapy following its Acera acquisition. The combination is a portfolio and workflow milestone; comparative healing or cost superiority is not established by clearance.",
-        "url": "https://news.solventum.com/press-releases/detail/148/solventum-announces-fda-510k-clearance-for-combined-use-of-restrata-matrix-and-solventum-v-a-c-therapy",
+        "url": "https://investors.solventum.com/news-events/press-releases/detail/155/solventum-announces-fda-510k-clearance-for-combined-use-of-restrata-matrix-and-solventum-v-a-c-therapy",
         "milestone": "Regulatory Milestone",
         "sourceType": "Company press release",
         "revenue": "",
@@ -430,9 +527,9 @@ window.MEDTECH_REFRESH = {
       "10.7%",
       "Smith+Nephew Q3 Advanced Wound Devices growth",
       "Underlying growth, Q3 2026; includes multiple products",
-      1
+      2
     ],
-    "context": "Q3 device growth, Solventum's combined-use clearance and skin-substitute policy changes create divergent opportunity and risk across wound devices, bioactives and dressings. The competitive lens should include clinical enablement, training, logistics, maintenance and hospital-to-home continuity as well as technology.",
+    "context": "Q3 device growth, Solventum's combined-use clearance and skin-substitute policy changes create divergent opportunity and risk across wound devices, bioactives and dressings. The competitive lens should include clinical enablement, training, logistics, maintenance and hospital-to-home continuity as well as technology. Convatec's November trading update reinforces the need to separate access and demand drivers for dressings, bioactives and wound devices.",
     "dynamics": [
       "Compare traditional versus single-use NPWT by wound indication, dressing workflow, wear, therapy continuity, training, logistics and service economics. Combined-use clearance adds a modality-specific benchmark, not a superiority claim.",
       "Evaluate the 2027 Medicare rule against product-level coding, setting, applicable payment and local coverage; model access scenarios without assuming one rate applies universally.",
@@ -448,27 +545,27 @@ window.MEDTECH_REFRESH = {
     "roles": [
       [
         "Device versus bioactive exposure",
-        "Smith+Nephew's strong device growth and bioactives pressure show the need to separate wound segments; Solventum's combination clearance signals broader therapy positioning. Review service economics, access risk and account-level adoption before inferring share shifts.",
+        "Smith+Nephew's strong device growth and bioactives pressure show the need to separate wound segments; Solventum's combination clearance signals broader therapy positioning. Review service economics, access risk and account-level adoption before inferring share shifts. Compare Convatec's dressing and InnovaMatrix trends with S+N and Solventum, keeping segment definitions distinct.",
         "Where are credible opportunities to retain or win accounts through therapy continuity and measurable service performance?"
       ],
       [
         "Therapy solution roadmap",
-        "Restrata plus V.A.C. clearance strengthens the relevance of integrated therapy pathways, while PICO and LEAF momentum highlights differentiated care settings. Benchmark indication, dressings, device usability, monitoring and service handoffs; evaluate total cost across the episode.",
+        "Restrata plus V.A.C. clearance strengthens the relevance of integrated therapy pathways, while PICO and LEAF momentum highlights differentiated care settings. Benchmark indication, dressings, device usability, monitoring and service handoffs; evaluate total cost across the episode. Benchmark dressing and device pathways separately, including nursing workflow and service.",
         "Which therapy-enablement features or services address the largest verified workflow gaps in acute, post-acute and home settings?"
       ],
       [
         "Commercial decision makers",
-        "Wound clinicians and surgeons shape therapy suitability; procurement, value analysis, discharge planners and home-health operators influence access and operational adoption. Test training, supply reliability, response-time and transition-of-care propositions with each stakeholder rather than making unverified promises.",
+        "Wound clinicians and surgeons shape therapy suitability; procurement, value analysis, discharge planners and home-health operators influence access and operational adoption. Test training, supply reliability, response-time and transition-of-care propositions with each stakeholder rather than making unverified promises. Validate whether formulary and procurement leads value reliable support, discharge coordination and episode economics.",
         "Who champions, evaluates and awards the contract, and what service-level evidence could support switching from an incumbent?"
       ],
       [
         "Adjacent solutions",
-        "Solventum's Acera integration illustrates a device-plus-matrix adjacency, while CMS policy creates distinct economics for bioactives. Assess partnerships in home delivery, monitoring and education as hypotheses, with contracting and payment feasibility by care setting.",
+        "Solventum's Acera integration illustrates a device-plus-matrix adjacency, while CMS policy creates distinct economics for bioactives. Assess partnerships in home delivery, monitoring and education as hypotheses, with contracting and payment feasibility by care setting. Assess skin-substitute exposure and home-care service adjacency against product-specific payment.",
         "Which capabilities would broaden a wound-care pathway without introducing unsustainable service or reimbursement exposure?"
       ],
       [
         "Clinical evidence and R&D",
-        "Combined-use FDA clearance establishes regulatory status for the specified combination, not superiority over alternative care. Compare healing outcomes, adverse events, dressing burden, treatment duration and care-setting continuity in relevant wound populations.",
+        "Combined-use FDA clearance establishes regulatory status for the specified combination, not superiority over alternative care. Compare healing outcomes, adverse events, dressing burden, treatment duration and care-setting continuity in relevant wound populations. Assess product-specific healing evidence and reimbursement-related access independently of sales.",
         "What pragmatic clinical and economic endpoints could establish incremental value for integrated NPWT, prevention or home support?"
       ]
     ],
@@ -476,6 +573,18 @@ window.MEDTECH_REFRESH = {
   },
   "Clinical Laboratory Services": {
     "signals": [
+      {
+        "date": "2026-11-30",
+        "company": "Labcorp",
+        "theme": "Partnership, M&A",
+        "title": "Labcorp agrees to acquire select MAKO Medical assets",
+        "summary": "Labcorp announced an agreement for select MAKO Medical assets, aiming to broaden physician and patient access to its testing network, specialty menu, analytics and digital tools. The transaction is announced, not completed; monitor integration, local service continuity and retention.",
+        "url": "https://labcorp.gcs-web.com/news-releases/news-release-details/labcorp-announces-agreement-acquire-select-assets-mako-medical",
+        "milestone": "M&A",
+        "sourceType": "Company press release",
+        "revenue": "",
+        "source": "Labcorp"
+      },
       {
         "date": "2026-11-04",
         "company": "CMS",
@@ -529,9 +638,9 @@ window.MEDTECH_REFRESH = {
       "$3.10B",
       "Quest Q3 2026 revenue",
       "Company-reported +10.0% year over year",
-      2
+      3
     ],
-    "context": "Q3 reporting highlights lab network growth, specialty tests, consumer channels and automation, alongside upcoming CLFS rules. Differentiate announced partnerships and new test availability from realized volume, market share and independently measured productivity.",
+    "context": "Q3 reporting highlights lab network growth, specialty tests, consumer channels and automation, alongside upcoming CLFS rules. Differentiate announced partnerships and new test availability from realized volume, market share and independently measured productivity. Labcorp's November 30 MAKO asset agreement adds a new consolidation signal; customer access and integration benefits remain prospective pending closing.",
     "dynamics": [
       "Assess each specialty assay using clinical utility, ordering indication, regulatory status, reimbursement and downstream action. Distinguish testing demand from reimbursed test volume.",
       "Compare outreach acquisitions, co-lab arrangements and reference testing with contract economics, integration costs, turnaround and local service levels.",
@@ -547,27 +656,27 @@ window.MEDTECH_REFRESH = {
     "roles": [
       [
         "Network growth and reimbursement",
-        "Quest and Labcorp reported Q3 growth, while the CY2027 CLFS update creates a code-specific pricing exposure. Distinguish organic growth, acquisition effects, specialty mix and automation benefits before allocating investment.",
+        "Quest and Labcorp reported Q3 growth, while the CY2027 CLFS update creates a code-specific pricing exposure. Distinguish organic growth, acquisition effects, specialty mix and automation benefits before allocating investment. Track network consolidation while separating expected scale benefits from integration costs.",
         "Which specialties and network partnerships offer durable contribution margin under realistic reimbursement scenarios?"
       ],
       [
         "Test and analytics portfolio",
-        "Quest's expanded AD-Detect offering and Labcorp's melanoma CDx milestone support tracking specialty-menu innovation. Evaluate test utility, ordering pathways, turnaround, integration, reimbursement and evidence rather than test-count growth alone.",
+        "Quest's expanded AD-Detect offering and Labcorp's melanoma CDx milestone support tracking specialty-menu innovation. Evaluate test utility, ordering pathways, turnaround, integration, reimbursement and evidence rather than test-count growth alone. Assess specialty menu, digital integration and service continuity in acquired networks.",
         "Which clinical tests or analytics features would solve verified unmet needs for hospital and physician customers?"
       ],
       [
         "Channel and buyer strategy",
-        "The announced Apple Health panel illustrates a consumer access model, while hospital partnerships require a distinct commercial approach. Validate channel economics, physician follow-up, operational SLAs, clinical utility and buyer decision rights.",
+        "The announced Apple Health panel illustrates a consumer access model, while hospital partnerships require a distinct commercial approach. Validate channel economics, physician follow-up, operational SLAs, clinical utility and buyer decision rights. Validate transition support, turnaround commitments and collection access with buyers.",
         "Which promises around TAT, service, data integration or patient access are credible to lab directors, clinicians and procurement?"
       ],
       [
         "Partnership and network strategy",
-        "Both national providers continue to report network and specialty growth; Quest also disclosed outreach/co-lab activity. Evaluate acquisition, joint venture and reference-lab alternatives using integration cost, local customer relationships and test economics.",
+        "Both national providers continue to report network and specialty growth; Quest also disclosed outreach/co-lab activity. Evaluate acquisition, joint venture and reference-lab alternatives using integration cost, local customer relationships and test economics. Compare asset acquisitions, outreach partnerships and reference contracts using account-level economics.",
         "Which health-system partnership models create defensible value relative to insourcing or competing reference-lab options?"
       ],
       [
         "Evidence and laboratory innovation",
-        "Recent pTau217 and CDx developments highlight different intended uses and evidence needs. Verify regulatory labeling, validation, diagnostic pathways and clinical actionability; use controlled pilots for AI-enabled workflow before asserting outcome or cost improvements.",
+        "Recent pTau217 and CDx developments highlight different intended uses and evidence needs. Verify regulatory labeling, validation, diagnostic pathways and clinical actionability; use controlled pilots for AI-enabled workflow before asserting outcome or cost improvements. Evaluate validation, quality oversight, IT integration and test continuity during network transitions.",
         "Which assay performance, workflow or outcomes evidence is needed for adoption by laboratory medical directors and ordering specialists?"
       ]
     ],
@@ -599,7 +708,7 @@ window.MEDTECH_REFRESH = {
       (en.pmrLenses||[]).forEach(x=>{if(x.decision&&x.decision.length<160){const id=(x.ids||[]).join(" ");const role=/pricing|conjoint|message/.test(id)?2:/concept|workflow/.test(id)?1:/expert/.test(id)?4:/segmentation|quant/.test(id)?0:2;x.decision=append(x.decision,"Validation question: "+r.roles[role][2]);}});
     }
     if(ev){
-      ev.updated="2 December 2026 (selected public-signal refresh)";
+      ev.updated=window.MEDTECH_RESEARCH_AS_OF+" (selected public-signal refresh)";
       ev.evidenceNote=append(ev.evidenceNote,"Historical burden and market estimates retain their original reference periods. Recent company disclosures and regulatory events are not market-share estimates.");
       ev.sources=ev.sources||[];
       const [value,label,note,idx]=r.fact, f=r.signals[idx];
@@ -617,7 +726,7 @@ window.MEDTECH_REFRESH = {
       ex.pmrQuestions=[...(ex.pmrQuestions||[]),r.research];
     }
     if(st){
-      st.trends=[{title:"Recent public intelligence: December 2026 review",text:r.context,importance:"High"},...(st.trends||[])];
+      st.trends=[{title:"Recent public intelligence: "+window.MEDTECH_RESEARCH_AS_OF+" review",text:r.context,importance:"High"},...(st.trends||[])];
       st.growthInsights=[{title:"Recent company and regulatory context",text:r.roles[0][1],importance:"High"},...(st.growthInsights||[])];
     }
     if(day){
